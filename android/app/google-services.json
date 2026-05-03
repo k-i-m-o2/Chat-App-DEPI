@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586516969524",
+    "project_id": "chat-depi-fd292",
+    "storage_bucket": "chat-depi-fd292.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586516969524:android:9328ddc4acc5062f26b261",
+        "android_client_info": {
+          "package_name": "com.example.chat_depi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0GklLPhwMwMbNDppVfkQfSOZEXP0_9Wc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
